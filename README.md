@@ -52,7 +52,7 @@ Learn to build production data pipelines using Databricks. This course covers:
 1. Sign up for the [Databricks Community Edition](https://community.cloud.databricks.com/) (free)
 2. Clone this repository:
    ```bash
-   git clone https://github.com/alfredodeza/databricks-data-engineering.git
+   git clone https://github.com/paiml/databricks-data-engineering.git
    ```
 3. Upload example files from `examples/` to your Databricks workspace
 4. Create a Delta Live Tables pipeline and point it to the uploaded file
@@ -150,7 +150,7 @@ databricks-data-engineering/
 
 This course is published on Coursera as part of the **Enterprise AI and Data Engineering with Databricks**
 specialization. Marketing assets are generated using the
-[resolve-pipeline](https://github.com/noahgift/resolve-pipeline) toolkit's Coursera slash commands.
+resolve-pipeline toolkit's Coursera slash commands.
 
 ### Generated Assets
 
